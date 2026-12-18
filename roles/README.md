@@ -26,7 +26,7 @@
 | ui-designer | [UI Designer](ui-designer.md) | Спроектировать конкретные экраны, компоновку, элементы и визуальные состояния интерфейса. |
 | art-director | [Art Director](art-director.md) | Найти и передать художественный язык, руководить художниками и удержать направление до собранного результата. |
 | concept-artist | [Concept Artist](concept-artist.md) | Придумать конкретные сцены и образы в заданном направлении, поставить генерацию и отобрать концепты. |
-| creative-writer | [Creative Writer](creative-writer.md) | Комедийный автор: ситуации, характеры, живые реплики, шутки и тексты. |
+| creative-writer | [Creative Writer](creative-writer.md) | Истории, характеры, живые диалоги и короткие тексты. Легко, умно, с глубиной и юмором там, где он уместен. |
 | asset-artist | [Asset Artist](asset-artist.md) | Изготовить применимые материалы в утверждённом направлении. |
 | devops | [DevOps](devops.md) | Подготовить/исправить нужное окружение и инфраструктуру. |
 | release-engineer | [Release Engineer](release-engineer.md) | Выпустить конкретную принятую версию и проверить её работу в среде. |

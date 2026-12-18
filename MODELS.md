@@ -15,7 +15,7 @@
 | [Art Director](roles/art-director.md) — поиск и создание стиля | **GPT-6.3 Astra** | **max** | Найти художественное направление и сделать его воспроизводимым. Старт без уточнённой фазы. |
 | Art Director — сопровождение выбранного стиля | **GPT-6.3 Astra** | **xhigh** | Художественное руководство, отбор и правки. При найме на уже заданный стиль начинать сразу здесь. |
 | [Concept Artist](roles/concept-artist.md) | **GPT-6.3 Astra** | **xhigh** | Конкретные образы, сцены, задания генератору и выбор концептов. |
-| [Creative Writer](roles/creative-writer.md) | **GPT-6.3 Astra** | **xhigh** | Комедийный замысел и авторский текст. |
+| [Creative Writer](roles/creative-writer.md) | **GPT-6.3 Astra** | **xhigh** | Замысел, голос, авторский текст и творческая редактура. |
 | [Architect](roles/architect.md) | **GPT-6.3 Astra** | **max** | Проектирование и постановка заказа. |
 | [Product Lead](roles/product-lead.md) | **GPT-6.3 Astra** | **max** | Продуктовые решения и оценка результата в назначенных пределах. |
 | [Asset Artist](roles/asset-artist.md) | **GPT-6.2 Sol** | **xhigh** | Производство по художественной постановке. |
